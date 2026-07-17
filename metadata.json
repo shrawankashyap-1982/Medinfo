@@ -1,0 +1,6 @@
+{
+  "name": "Medical Intelligence Assistant",
+  "description": "An expert medical and pharmaceutical intelligence assistant providing highly accurate, structured information about Allopathic, Ayurvedic, Homeopathic, and Unani medicines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
